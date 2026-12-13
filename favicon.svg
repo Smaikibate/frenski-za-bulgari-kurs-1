@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="blade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1d2026"/><stop offset="0.45" stop-color="#2b2f36"/><stop offset="0.7" stop-color="#4a505b"/><stop offset="1" stop-color="#23272e"/>
+    </linearGradient>
+    <linearGradient id="tsuka" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#15171b"/><stop offset="0.5" stop-color="#2e3138"/><stop offset="1" stop-color="#15171b"/>
+    </linearGradient>
+  </defs>
+  <rect width="170.67" height="512" fill="#0055A4"/>
+  <rect x="170.67" width="170.67" height="512" fill="#FFFFFF"/>
+  <rect x="341.33" width="170.67" height="512" fill="#EF4135"/>
+  <g stroke="#14161a" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+    <!-- blade: slight curve, tip at top -->
+    <path d="M256 22 C246 90 236 170 238 250 C239 290 240 320 241 346 L271 346 C272 320 273 290 274 250 C276 170 266 90 256 22 Z" fill="url(#blade)"/>
+    <!-- highlight line along the edge -->
+    <path d="M259 52 C252 120 246 190 247 260 C247.5 290 248 315 248.5 338" fill="none" stroke="#aab2bf" stroke-width="4"/>
+    <!-- habaki collar -->
+    <rect x="236" y="344" width="40" height="16" rx="3" fill="#b8963e"/>
+    <!-- tsuba guard spanning into blue and red bands -->
+    <ellipse cx="256" cy="374" rx="128" ry="17" fill="#3a3326"/>
+    <ellipse cx="256" cy="372" rx="112" ry="9" fill="none" stroke="#6b5b3a" stroke-width="3"/>
+    <!-- tsuka handle -->
+    <path d="M232 390 L280 390 L276 470 L236 470 Z" fill="url(#tsuka)"/>
+    <!-- wrap diamonds -->
+    <g stroke="#8d8577" stroke-width="4" fill="none">
+      <path d="M234 402 L278 418 M278 402 L234 418"/>
+      <path d="M235 426 L277 442 M277 426 L235 442"/>
+      <path d="M236 450 L276 464 M276 450 L236 464"/>
+    </g>
+    <!-- pommel -->
+    <path d="M232 468 L280 468 L276 490 Q256 498 236 490 Z" fill="#2a2418"/>
+  </g>
+</svg>
